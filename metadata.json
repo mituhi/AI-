@@ -1,0 +1,6 @@
+{
+  "name": "电力交易辅助决策系统",
+  "description": "基于时序与气象预测大模型的电力交易智能决策、全景监控、现货与绿电交易、高级市场分析及运行管理面板。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
